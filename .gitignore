@@ -1,16 +1,16 @@
-# KiCad temporary and backup files
-*.bak
+# KiCad files to ignore (Confidential)
+*.kicad_pcb
+*.kicad_sch
+*.kicad_pro
+*.kicad_prl
 *.kicad_pcb-bak
 *.kicad_sch-bak
 *-backups/
 _autosave-*
-*.lck
-fp-info-cache
 
-# Reports
-*.rpt
-report.txt
+# Documentation & Guides
+*.pdf
 
-# OS
-Thumbs.db
+# System files
 .DS_Store
+Thumbs.db
